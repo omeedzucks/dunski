@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "33835633912",
+    "project_id": "task-time-9dbc8",
+    "storage_bucket": "task-time-9dbc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33835633912:android:d377a0790dac5ede84bf0d",
+        "android_client_info": {
+          "package_name": "com.tasktime.task_time"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAwMqMSmIf28l_k8MabmNICZ2DUJ51e9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
